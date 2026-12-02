@@ -1,0 +1,5 @@
+# Isi 1 private key (0x...) atau mnemonic phrase (12/24 kata) per baris.
+# File pkey.txt asli di-ignore oleh git dan TIDAK boleh di-commit.
+# Contoh format:
+# 0x0000000000000000000000000000000000000000000000000000000000000000
+# word1 word2 word3 ... word12

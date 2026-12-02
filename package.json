@@ -1,0 +1,25 @@
+{
+  "name": "krain-testnet-auto",
+  "version": "1.0.0",
+  "description": "Automation system for KRAIN Testnet Phase 1 Flash Quests (RPC tx, contract deploy, daily/weekly schedule)",
+  "type": "module",
+  "scripts": {
+    "start": "node src/cli.js run-once",
+    "status": "node src/cli.js status",
+    "faucet": "node src/cli.js faucet",
+    "faucet:camoufox": "python -u src/faucet_camoufox.py",
+    "distribute": "node src/cli.js distribute",
+    "send": "node src/cli.js send",
+    "deploy": "node src/cli.js deploy",
+    "web": "node src/cli.js web",
+    "run-once": "node src/cli.js run-once",
+    "schedule:daily": "node src/scheduler.js daily",
+    "schedule:weekly": "node src/scheduler.js weekly"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "ethers": "^6.13.5",
+    "node-cron": "^3.0.3",
+    "solc": "^0.8.28"
+  }
+}
